@@ -1,0 +1,48 @@
+<svg width="1120" height="280" viewBox="0 0 1120 280" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="t d">
+  <title id="t">warehouseFlow project card</title>
+  <desc id="d">Distributed order routing across Go microservices with Kafka and Redis.</desc>
+  <defs>
+    <linearGradient id="bg" x1="20" y1="10" x2="1100" y2="270" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0B0A1E"/><stop offset="0.56" stop-color="#1E1A45"/><stop offset="1" stop-color="#0A0918"/>
+    </linearGradient>
+    <linearGradient id="chip" x1="36" y1="32" x2="170" y2="60" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#2C2668"/><stop offset="1" stop-color="#1A1642"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(934 44) rotate(18) scale(220 130)">
+      <stop stop-color="#8B7CFF" stop-opacity="0.24"/><stop offset="1" stop-color="#8B7CFF" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="30" height="30" patternUnits="userSpaceOnUse">
+      <path d="M30 0H0V30" fill="none" stroke="#B3A6FF" stroke-opacity="0.08" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <rect width="1120" height="280" rx="30" fill="url(#bg)"/>
+  <rect width="1120" height="280" rx="30" fill="url(#grid)"/>
+  <rect x="1" y="1" width="1118" height="278" rx="29" fill="none" stroke="#B3A6FF" stroke-opacity="0.16"/>
+  <circle cx="934" cy="44" r="198" fill="url(#glow)"/>
+
+  <g stroke="#B3A6FF" fill="none" stroke-width="3" stroke-opacity="0.75" stroke-linecap="round">
+    <path d="M792 124H840"/><path d="M912 124H936"/>
+    <path d="M936 124H956V84H976"/><path d="M936 124H976"/><path d="M936 124H956V164H976"/>
+  </g>
+  <rect x="726" y="106" width="66" height="36" rx="12" fill="#2C2668" stroke="#B3A6FF" stroke-opacity="0.5"/>
+  <rect x="840" y="106" width="72" height="36" rx="12" fill="#2C2668" stroke="#B3A6FF" stroke-opacity="0.5"/>
+  <rect x="976" y="66" width="62" height="36" rx="12" fill="#1A1642" stroke="#B3A6FF" stroke-opacity="0.38"/>
+  <rect x="976" y="106" width="62" height="36" rx="12" fill="#1A1642" stroke="#B3A6FF" stroke-opacity="0.38"/>
+  <rect x="976" y="146" width="62" height="36" rx="12" fill="#1A1642" stroke="#B3A6FF" stroke-opacity="0.38"/>
+  <text x="759" y="129" text-anchor="middle" fill="#DDD7FF" font-family="Verdana, Arial, sans-serif" font-size="12">orders</text>
+  <text x="876" y="129" text-anchor="middle" fill="#DDD7FF" font-family="Verdana, Arial, sans-serif" font-size="12">router</text>
+  <text x="1007" y="89" text-anchor="middle" fill="#BDB1FF" font-family="Verdana, Arial, sans-serif" font-size="11">zone a</text>
+  <text x="1007" y="129" text-anchor="middle" fill="#BDB1FF" font-family="Verdana, Arial, sans-serif" font-size="11">zone b</text>
+  <text x="1007" y="169" text-anchor="middle" fill="#BDB1FF" font-family="Verdana, Arial, sans-serif" font-size="11">zone c</text>
+
+  <rect x="36" y="30" width="173" height="30" rx="15" fill="url(#chip)" stroke="#B3A6FF" stroke-opacity="0.18"/>
+  <text x="122.5" y="49.68" text-anchor="middle" fill="#CFC6FF" font-family="Verdana, Arial, sans-serif" font-size="13" letter-spacing="1.3">SHOWCASE / 01</text>
+  <text x="36" y="96" fill="#BDB1FF" font-family="Verdana, Arial, sans-serif" font-size="15" letter-spacing="1.3">DISTRIBUTED ORDER ROUTING</text>
+  <text x="36" y="154" fill="#F8F6FF" font-family="Verdana, Arial, sans-serif" font-size="58" font-weight="700">warehouseFlow</text>
+  <text x="36" y="194" fill="#DDD7FF" font-family="Verdana, Arial, sans-serif" font-size="19">Go microservices routing warehouse orders, with Kafka</text>
+  <text x="36" y="224" fill="#DDD7FF" font-family="Verdana, Arial, sans-serif" font-size="19">carrying events and Redis holding hot-path state.</text>
+
+  <path d="M660 214H1084" fill="none" stroke="#B3A6FF" stroke-opacity="0.16" stroke-width="1.5"/>
+  <text x="872" y="250" text-anchor="middle" fill="#CFC6FF" font-family="Verdana, Arial, sans-serif" font-size="17">Go • Kafka • Redis • PostgreSQL • AWS ECS</text>
+</svg>

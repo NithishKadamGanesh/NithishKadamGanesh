@@ -1,0 +1,49 @@
+<svg width="1120" height="280" viewBox="0 0 1120 280" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="t d">
+  <title id="t">AlphaWealth project card</title>
+  <desc id="d">Self-hosted personal finance and market research platform.</desc>
+  <defs>
+    <linearGradient id="bg" x1="20" y1="10" x2="1100" y2="270" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#1E1405"/><stop offset="0.56" stop-color="#48300C"/><stop offset="1" stop-color="#170F04"/>
+    </linearGradient>
+    <linearGradient id="chip" x1="36" y1="32" x2="170" y2="60" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#5C3D10"/><stop offset="1" stop-color="#3A2609"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(934 44) rotate(18) scale(220 130)">
+      <stop stop-color="#FFB33D" stop-opacity="0.24"/><stop offset="1" stop-color="#FFB33D" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="30" height="30" patternUnits="userSpaceOnUse">
+      <path d="M30 0H0V30" fill="none" stroke="#FFC97A" stroke-opacity="0.08" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <rect width="1120" height="280" rx="30" fill="url(#bg)"/>
+  <rect width="1120" height="280" rx="30" fill="url(#grid)"/>
+  <rect x="1" y="1" width="1118" height="278" rx="29" fill="none" stroke="#FFC97A" stroke-opacity="0.16"/>
+  <circle cx="934" cy="44" r="198" fill="url(#glow)"/>
+
+  <g stroke="#FFC97A" stroke-width="3" stroke-opacity="0.5" stroke-linecap="round">
+    <path d="M742 150V88"/><path d="M786 168V70"/><path d="M830 140V78"/>
+    <path d="M874 176V96"/><path d="M918 132V62"/><path d="M962 160V84"/><path d="M1006 122V56"/>
+  </g>
+  <g fill="#FFB33D" fill-opacity="0.85">
+    <rect x="734" y="104" width="16" height="30" rx="4"/>
+    <rect x="778" y="92" width="16" height="52" rx="4"/>
+    <rect x="822" y="96" width="16" height="28" rx="4"/>
+    <rect x="866" y="116" width="16" height="44" rx="4"/>
+    <rect x="910" y="80" width="16" height="34" rx="4"/>
+    <rect x="954" y="102" width="16" height="40" rx="4"/>
+    <rect x="998" y="72" width="16" height="30" rx="4"/>
+  </g>
+  <path d="M742 128L786 118L830 110L874 138L918 97L962 122L1006 87"
+        fill="none" stroke="#FFFAF0" stroke-opacity="0.7" stroke-width="3" stroke-linejoin="round"/>
+
+  <rect x="36" y="30" width="173" height="30" rx="15" fill="url(#chip)" stroke="#FFC97A" stroke-opacity="0.18"/>
+  <text x="122.5" y="49.68" text-anchor="middle" fill="#FFDCA8" font-family="Verdana, Arial, sans-serif" font-size="13" letter-spacing="1.3">SHOWCASE / 02</text>
+  <text x="36" y="96" fill="#FFD79B" font-family="Verdana, Arial, sans-serif" font-size="15" letter-spacing="1.3">PERSONAL FINANCE PLATFORM</text>
+  <text x="36" y="154" fill="#FFFAF0" font-family="Verdana, Arial, sans-serif" font-size="58" font-weight="700">AlphaWealth</text>
+  <text x="36" y="194" fill="#FFE9CC" font-family="Verdana, Arial, sans-serif" font-size="19">Self-hosted market and portfolio command center with</text>
+  <text x="36" y="224" fill="#FFE9CC" font-family="Verdana, Arial, sans-serif" font-size="19">analytics, sentiment, and strategy backtesting.</text>
+
+  <path d="M660 214H1084" fill="none" stroke="#FFC97A" stroke-opacity="0.16" stroke-width="1.5"/>
+  <text x="872" y="250" text-anchor="middle" fill="#FFDCA8" font-family="Verdana, Arial, sans-serif" font-size="17">Java • Spring Boot • PostgreSQL • Redis</text>
+</svg>

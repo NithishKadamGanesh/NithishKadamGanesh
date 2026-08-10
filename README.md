@@ -20,43 +20,60 @@
 
 I like building software that is strong on both sides of the screen: backend systems that hold up under pressure and user experiences that feel intentional instead of incidental.
 
-My recent work spans healthcare reporting systems, distributed warehouse workflows, and projects like Arcanum, where I helped build a live event platform that handled 140+ registrations, 90+ concurrent users, and 12K+ submissions across a 10-hour puzzle competition.
+Most of my work lives in the plumbing — routing, queues, storage, and the APIs on top. Recent projects span distributed order routing across Go services, healthcare reporting infrastructure, and Arcanum, a live event platform that carried 140+ registrations, 90+ concurrent users, and 12K+ submissions through a 10-hour puzzle competition with no second chances.
 
 ## Showcase Projects
 
 <p align="center">
+  <a href="https://github.com/NithishKadamGanesh/warehouseFlow">
+    <img src="./warehouseflow-card.svg" alt="warehouseFlow — distributed order routing across Go microservices" width="100%" />
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/NithishKadamGanesh/AlphaWealth">
+    <img src="./alphawealth-card.svg" alt="AlphaWealth — self-hosted personal finance and market research platform" width="100%" />
+  </a>
+</p>
+
+<p align="center">
   <a href="https://github.com/Arcanum-CTF">
-    <img src="./arcanum-card.svg" alt="Arcanum showcase card" width="100%" />
+    <img src="./arcanum-card.svg" alt="Arcanum — live puzzle competition platform" width="100%" />
   </a>
 </p>
 
 <p align="center">
   <a href="https://github.com/NithishKadamGanesh/CityDiaries">
-    <img src="./citydiaries-card.svg" alt="CityDiaries showcase card" width="100%" />
+    <img src="./citydiaries-card.svg" alt="CityDiaries — social travel diary and discovery app" width="100%" />
   </a>
 </p>
 
 <p align="center">
   <a href="https://github.com/NithishKadamGanesh/Fudget">
-    <img src="./fudget-card.svg" alt="Fudget showcase card" width="100%" />
+    <img src="./fudget-card.svg" alt="Fudget — ML recipe assistant that detects ingredients" width="100%" />
   </a>
-</p>
-
-<p align="center">
-  <sub>Arcanum currently links to the public GitHub organization page.</sub>
 </p>
 
 ## Stack Constellation
 
-`Java` `Spring Boot` `Go` `FastAPI` `Node.js` `React` `PostgreSQL` `MongoDB` `Redis` `Kafka` `RabbitMQ` `AWS` `Docker` `Kubernetes` `Terraform`
+| | |
+| --- | --- |
+| **Languages** | `Java` `Go` `Python` `JavaScript` |
+| **Backend** | `Spring Boot` `FastAPI` `Node.js` `React` |
+| **Data & messaging** | `PostgreSQL` `MongoDB` `Redis` `Kafka` `RabbitMQ` |
+| **Infrastructure** | `AWS` `Docker` `Kubernetes` `Terraform` |
 
 ## Experience Pulse
+
+<!-- Add your current role as the first row before pushing:
+| Company | What you own there, in one line. |
+-->
 
 | Phase | Build highlights |
 | --- | --- |
 | Wintergreen | Built reporting infrastructure and APIs for healthcare workflows with Node.js, Express, JasperReports, React Native, PHP, and Laravel. |
 | Manhattan Associates | Shipped distributed transaction flows, messaging pipelines, and warehouse management enhancements for global clients. |
-| Northeastern University | Pursuing an M.S. in Computer Science with coursework in Algorithms, AI, Database Systems, NLP, and Scalable Distributed Systems. |
+| Northeastern University | M.S. in Computer Science, with coursework in Algorithms, AI, Database Systems, NLP, and Scalable Distributed Systems. |
 
 ## Signal Outside Work
 
@@ -67,5 +84,5 @@ Chelsea FC, Formula 1, RCB, boxing, manga, and manhwa.
   ·
   <a href="https://www.linkedin.com/in/nithishkadam/">linkedin</a>
   ·
-  <a href="mailto:nithishkadam@gmail.com">email</a>
+  <a href="mailto:nithishkadamganesh@gmail.com">email</a>
 </p>
