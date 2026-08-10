@@ -1,5 +1,7 @@
 <div align="center">
-  <img src="./hero-panel.svg" alt="Nithish Kadam Ganesh hero panel" width="100%" />
+  <a href="https://www.nithishkadam.com/">
+    <img src="./hero-panel.svg" alt="Nithish Kadam Ganesh hero panel" width="100%" />
+  </a>
 </div>
 
 <p align="center">
