@@ -39,7 +39,7 @@ Most of my work lives in the plumbing — routing, queues, storage, and the APIs
 </p>
 
 <p align="center">
-  <a href="https://github.com/Arcanum-CTF">
+  <a href="https://arcanumverse.org/demo">
     <img src="./arcanum-card.svg" alt="Arcanum — live puzzle competition platform" width="100%" />
   </a>
 </p>
