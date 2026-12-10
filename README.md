@@ -24,6 +24,14 @@ I like building software that is strong on both sides of the screen: backend sys
 
 Most of my work lives in the plumbing — routing, queues, storage, and the APIs on top. Recent projects span distributed order routing across Go services, healthcare reporting infrastructure, and Arcanum, a live event platform that carried 140+ registrations, 90+ concurrent users, and 12K+ submissions through a 10-hour puzzle competition with no second chances.
 
+## Hackathon
+
+<p align="center">
+  <a href="https://github.com/NithishKadamGanesh/Keytos-hackathon">
+    <img src="./keytos-card.svg" alt="FireBreak — 2nd place at Keytos Hack, Cyber Quest track, $750 prize" width="100%" />
+  </a>
+</p>
+
 ## Showcase Projects
 
 <p align="center">
